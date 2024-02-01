@@ -34,7 +34,7 @@ Thank you for using Good Vibes Only ("Good Vibes Only"). This Privacy Policy out
 
 **6. Changes to This Privacy Policy**
 
-6.1 **Updates:** We reserve the right to update this Privacy Policy to reflect changes in our practices. The updated version will be posted on gvobot.app/privacy-policy with the effective date.
+6.1 **Updates:** We reserve the right to update this Privacy Policy to reflect changes in our practices. The updated version will be posted on gvobot.app/privacy with the effective date.
 
 **7. Contact Information**
 
